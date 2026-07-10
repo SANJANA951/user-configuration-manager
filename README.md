@@ -81,7 +81,7 @@ This repository is part of my Python practice and learning journey. It contains 
 
 **Sanjana Saroj**
 
-GitHub: https://github.com/SANJANA951
+GitHub: https://github.com/SANJANA951/user-configuration-manager
 
 ---
 
